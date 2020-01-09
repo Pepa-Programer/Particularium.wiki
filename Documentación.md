@@ -1,4 +1,5 @@
 * Lista de reproducción Firebase (Español): https://www.youtube.com/playlist?list=PLIcuwIrm4rKe5q8WOxVj62104-GT0xspl#
+* Documentación Firebase: https://firebase.google.com/docs/android/setup
 
 ***
 
