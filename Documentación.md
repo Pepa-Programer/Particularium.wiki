@@ -11,4 +11,5 @@
 ***
 
 * Explicación de que es un Mock y que diferencia hay con los Stub y para que se utilizan: https://itblogsogeti.com/2015/03/26/desarrollo-pruebas-unitarias-trinitario-gomez-sogeti/
-*Mock en Ionic: https://blog.ng-classroom.com/blog/ionic2/unit-test-http-client/
+
+* Mock en Ionic: https://blog.ng-classroom.com/blog/ionic2/unit-test-http-client/
